@@ -151,7 +151,11 @@ Two more things to know:
 - Checking your key costs 1 call. The result is remembered for 10 minutes.
 - If a call hits your plan's speed limit, the server waits a moment and tries again. A repeat can count as another call.
 
-To see where you stand, ask your agent "how many API calls do I have left?". The `api_usage` tool answers with your plan, monthly limit, calls used, calls left and the date the count starts again. It counts direct API calls and MCP calls together and costs no API call. The latest calls can take a while to show. The same numbers are on [spacescan.io/apis](https://spacescan.io/apis).
+To see where you stand, ask your agent "how many API calls do I have left?". The `api_usage` tool answers with your plan, monthly limit, calls used, calls left and the date the count starts again. It counts direct API calls and MCP calls together and costs no API call. The same numbers are on [spacescan.io/apis](https://spacescan.io/apis).
+
+:::note These are not real time numbers
+New calls can take 30 minutes or more to show. If the number looks low or has not changed right after you used the API, check again later.
+:::
 
 ## Safety
 
