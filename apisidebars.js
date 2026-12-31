@@ -24,6 +24,11 @@ const sidebars = {
       id: 'getting-started',
     },
     {
+      type: 'doc',
+      label: 'AI agents (MCP)',
+      id: 'mcp',
+    },
+    {
       type: 'category',
       label: 'Address',
       items: [
