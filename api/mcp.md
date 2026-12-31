@@ -121,11 +121,13 @@ Some chat apps only accept MCP servers that use a sign-in page and have no place
 - Who are the 20 biggest holders of SBX?
 - Who owns this NFT, and who made it?
 - What is the latest block?
+- How many API calls do I have left this month?
 
 ## Tools
 
 | Tool | What it answers | API calls |
 |---|---|---|
+| `api_usage` | Your plan's monthly limit, calls used and calls left | 0 |
 | `find_token` | Finds a token's asset id from its name or symbol | 0 |
 | `wallet_overview` | XCH, tokens and NFTs a wallet holds | 3 |
 | `wallet_transactions` | XCH, token or NFT transfers of a wallet | 1 |
@@ -149,7 +151,7 @@ Two more things to know:
 - Checking your key costs 1 call. The result is remembered for 10 minutes.
 - If a call hits your plan's speed limit, the server waits a moment and tries again. A repeat can count as another call.
 
-You can follow your usage on [spacescan.io/apis](https://spacescan.io/apis).
+To see where you stand, ask your agent "how many API calls do I have left?". The `api_usage` tool answers with your plan, monthly limit, calls used, calls left and the date the count starts again. It counts direct API calls and MCP calls together and costs no API call. The latest calls can take a while to show. The same numbers are on [spacescan.io/apis](https://spacescan.io/apis).
 
 ## Safety
 
